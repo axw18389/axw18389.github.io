@@ -1,0 +1,95 @@
+body {
+        margin: 0;
+        padding: 0; 
+         background-color: #EBEDEA;
+      }
+      main {
+        padding: 1em;
+      }
+      #logo {
+        display: block;
+        height: 100px;
+      }
+      a {
+        color:#fff
+      }
+      a:hover {
+        color: #a2d0aa;
+      }
+      header {
+        background-color:#10142B;
+      }
+      #toggle-nav-btn {
+        display: none;
+        position: absolute;
+        right: 1em;
+        top: 1em;
+      }
+      #primary-nav { 
+        padding: 1em 0;
+        background-color: #10142b;
+      }
+      #primary-nav ul {
+        padding-left: 0;
+      }
+      #primary-nav li {
+        list-style: none;
+        display: inline-block;
+      }
+      #primary-nav a {
+        background-color: #10142b;
+        display: block;
+        padding: 1em;
+      }
+      .container {
+        max-width: 1440px;
+        margin: 0 auto;
+        height: 100%;
+      }
+      header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+      }
+      @media (max-width: 767px) {
+        header .container {
+          flex-direction: column;
+        }
+        #primary-nav {
+          width: 100%;
+          display: grid;
+          grid-template-rows: 0fr;
+          transition: grid-template-rows 0.5s ease-out;
+        }
+        #primary-nav li {
+          display: block;
+        }
+        body.nav-open #primary-nav {
+          grid-template-rows: 1fr;
+        }
+        .inner {
+          overflow: hidden;
+        }
+        #toggle-nav-btn {
+          display: block;
+        } 
+      } 
+
+      #hero{ 
+        padding:2em;
+      } 
+
+    .nav-bttn{ 
+      background-color: #674B8F; 
+      color: white;              
+      border: none;       
+      padding: 12px 24px;        
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 8px;        
+      cursor: pointer;           
+      transition: 0.2s ease, 0.1s ease;
+   }   
+
+

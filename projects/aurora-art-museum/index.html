@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" sizes="16x16" href="images/Aurora-Art-FaviconV1.png">
+    <title>Aurora Art Museum</title>
+      <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+     <button id="toggle-nav-btn" aria-expanded="false" aria-label="menu">
+      <span aria-hidden="true">&#9776;</span>
+    </button> 
+    <button id="toggle-nav-btn"></button>
+    <header>
+      <div class="container">
+        <a href="index.html">
+          <img src="images/Aurora-Art-Logo.png" alt="Aurora Art Museum Logo">
+        </a>
+        <nav id="primary-nav">
+          <div class="inner">
+            <ul>
+              <li><a href="#">Visit</a></li>
+              <li><a href="#">Exhibitions</a></li>
+              <li><a href="#">Events/Learn</a></li> 
+              <li><a href="#">About</a></li> 
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header> 
+
+     <div id="hero">
+        <h1>Welcome to the Aurora Art Museum</h1>  
+        <p> A contemporary cultural hub dedicated to celebrating creativity, 
+          fostering dialogue, and connecting communities through the power of art.</p>
+    </div> 
+
+    <button type="button" class="nav-bttn">Buy Tickets</button>
+
+    <button type="button" class="nav-bttn">Plan a Visit</button>
+
+
+
+    <main>
+      <div class="container">
+        <p>
+        </p>
+      </div>
+    </main>
+
+    <script>
+      window.onload = () => {
+       
+        const toggleNavBtn = document.getElementById("toggle-nav-btn");
+        toggleNavBtn.innerHTML = "&#9776;";
+        toggleNavBtn.addEventListener("click", () => {
+          document.body.classList.toggle("nav-open");
+          toggleNavBtn.innerHTML = document.body.classList.contains("nav-open")
+            ? "&#x2715"
+            : "&#9776;";
+        });
+      };
+    </script>
+  </body>
+</html>
