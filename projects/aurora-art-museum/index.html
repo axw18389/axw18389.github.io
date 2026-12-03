@@ -36,31 +36,30 @@
           fostering dialogue, and connecting communities through the power of art.</p>
     </div> 
 
-    <button type="button" class="nav-bttn">Buy Tickets</button>
 
-    <button type="button" class="nav-bttn">Plan a Visit</button>
+     <div class="container">
+      <button type="button" class="nav-bttn">Buy Tickets</button>
+      <button type="button" class="nav-bttn">Plan a Visit</button>
+     </div>
+
 
 
 
     <main>
       <div class="container">
-        <p>
+        <p>General Admission <br>
+         Adults: $12  <br>
+         Students & Seniors: $8 <br>
+         Children under 12: Free <br>
+         Members: Free 
         </p>
       </div>
-    </main>
+    </main> 
 
-    <script>
-      window.onload = () => {
-       
-        const toggleNavBtn = document.getElementById("toggle-nav-btn");
-        toggleNavBtn.innerHTML = "&#9776;";
-        toggleNavBtn.addEventListener("click", () => {
-          document.body.classList.toggle("nav-open");
-          toggleNavBtn.innerHTML = document.body.classList.contains("nav-open")
-            ? "&#x2715"
-            : "&#9776;";
-        });
-      };
-    </script>
+
+
+
+
+<script src="script.js"></script>
   </body>
 </html>
