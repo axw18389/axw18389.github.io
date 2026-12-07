@@ -1,10 +1,11 @@
 body {
         margin: 0;
-        padding: 0; 
+        padding: 0px;
          background-color: #EBEDEA;
       }
-      main {
-        padding: 1em;
+      main { 
+        flex: 1;
+        padding: 10px;
       }
       #logo {
         display: block;
@@ -80,15 +81,56 @@ body {
         } 
       } 
 
+      .Title-image{ 
+          width: 1280px;
+        border-radius: 12px; 
+        width: 100%; 
+      }
+
       #hero{ 
         padding:2em;
       } 
+
+    h1{ 
+      padding:20px;
+    }
+
+      .container { 
+      display: flex; 
+      flex-wrap: wrap;
+      justify-content: center; 
+      align-items: center;
+      gap: 20px;
+     } 
+
+      .visit-info {
+        align-items: flex-start;
+      }
+
+      .visit-info > div {
+        flex: 1 1 300px;
+      }
+
+      .exhibitions {
+        align-items: flex-start;
+      }
+
+      .exhibition-card {
+        flex: 1 1 300px;
+      }
+
+      .exhibition-card img {
+        max-width: 100%;
+        height: auto;
+      }
 
     .nav-bttn{ 
       background-color: #674B8F; 
       color: white;              
       border: none;       
-      padding: 12px 24px;        
+      align-items:center;
+      padding: 12px 24px;   
+      margin-right: 40px;     
       font-size: 16px;
       font-weight: 600;
       border-radius: 8px;        
@@ -96,4 +138,73 @@ body {
       transition: 0.2s ease, 0.1s ease;
    }   
 
+   .footer{ 
+    position: relative;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    margin-top: 2rem;
+    min-height: 160px;
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    background-color: #10142B;
+    color: white;
+   }
+
+   .footer-section {
+    flex: 1 1 220px;
+   }
+
+   .footer-section h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.1rem;
+   }
+
+   .footer-section p {
+    margin: 0;
+    line-height: 1.5;
+   }
+
+   .feature {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    box-sizing: border-box;
+   }
+
+   .feature img {
+    max-width: 100%;
+    height: auto;
+   }
+
+   .about-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+   }
+
+   .about-content img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 2rem;
+   }
+
+   .about-content > img,
+   .about-content > div {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+   }
+
+   .about-content > div {
+    text-align: left;
+   }
 

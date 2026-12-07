@@ -1,0 +1,192 @@
+body {
+        margin: 0;
+        padding: 0px;
+         background-color: #EBEDEA;
+      }
+      main { 
+        flex: 1;
+        padding: 10px;
+      }
+      #logo {
+        display: block;
+        height: 100px;
+      }
+      a {
+        color:#fff
+      }
+      a:hover {
+        color: #a2d0aa;
+      }
+      header {
+        background-color:#10142B;
+      }
+      #toggle-nav-btn {
+        display: none;
+        position: absolute;
+        right: 1em;
+        top: 1em;
+      }
+      #primary-nav { 
+        padding: 1em 0; 
+        padding-left: 1em 0;
+        background-color: #10142b;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      }
+      #primary-nav ul {
+        padding-left: 0;
+      }
+      #primary-nav li {
+        list-style: none;
+        display: inline-block;
+      }
+      #primary-nav a {
+        background-color: #10142b;
+        display: block;
+        padding: 1em;
+      }
+      .container {
+        max-width: 1440px;
+        margin: 0 auto;
+        height: 100%;
+        justify-content: center; 
+        padding: 2em;
+      }
+      header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+      }
+      @media (max-width: 767px) {
+        header .container {
+          flex-direction: column;
+        }
+        #primary-nav {
+          width: 100%;
+          display: grid;
+          grid-template-rows: 0fr;
+          transition: grid-template-rows 0.5s ease-out;
+        }
+        #primary-nav li {
+          display: block;
+        }
+        body.nav-open #primary-nav {
+          grid-template-rows: 1fr;
+        }
+        .inner {
+          overflow: hidden;
+        }
+        #toggle-nav-btn {
+          display: block;
+        } 
+      } 
+
+      .Title-image{ 
+          width: 1280px;
+        border-radius: 12px; 
+        width: 100%; 
+      }
+
+      #hero{ 
+        padding:2em;
+      } 
+
+    h1{ 
+      padding:20px;
+    }
+
+      .container { 
+      display: flex; 
+      flex-wrap: wrap;
+      justify-content: center; 
+      align-items: center;
+      gap: 20px;
+     } 
+
+      .visit-info {
+        align-items: flex-start;
+      }
+
+      .visit-info > div {
+        flex: 1 1 300px;
+      }
+
+      .exhibitions {
+        align-items: flex-start;
+      }
+
+      .exhibition-card {
+        flex: 1 1 300px;
+      }
+
+      .exhibition-card img {
+        max-width: 100%;
+        height: auto;
+      }
+
+    .nav-bttn{ 
+      background-color: #674B8F; 
+      color: white;              
+      border: none;       
+      align-items:center;
+      padding: 12px 24px;   
+      margin-right: 40px;     
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 8px;        
+      cursor: pointer;           
+      transition: 0.2s ease, 0.1s ease;
+   }   
+
+   .artist-profile {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+  padding-right: 0 2rem;
+}
+
+.artist-profile img {
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 767px) {
+  .artist-profile {
+    grid-template-columns: 1fr;
+  }
+}
+
+   .footer{ 
+    position: relative;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    min-height: 160px;
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    background-color: #10142B;
+    color: white;
+   }
+
+   .footer-section {
+    flex: 1 1 220px;
+   }
+
+   .footer-section h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.1rem;
+   }
+
+   .footer-section p {
+    margin: 0;
+    line-height: 1.5;
+   }
+
